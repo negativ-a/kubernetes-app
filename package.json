@@ -1,0 +1,18 @@
+{
+  "name": "kube-lab-app",
+  "version": "1.0.0",
+  "description": "Simple Node.js app for Kubernetes beginner lab",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/app.test.js"
+  },
+  "keywords": [
+    "kubernetes",
+    "node",
+    "devops",
+    "lab"
+  ],
+  "author": "",
+  "license": "MIT"
+}
